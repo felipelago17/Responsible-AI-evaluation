@@ -9,6 +9,37 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-11-30
+
+### Official & Regulatory
+
+- **[UK AI Security Institute]** [Technical primer: how AI is being used to build AI](https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Hidden in the Reasons: A Fairness Audit of LLM Mortgage Underwriting with Real HMDA Applications](https://arxiv.org/abs/2611.35677)
+- **[arXiv cs.CY]** [Clearing the Fog of War: Lessons from Vibe Coding a Red Alert Map Hacker](https://arxiv.org/abs/2611.35774)
+- **[arXiv cs.CY]** [Using Language Models to Predict Group Experiment Results](https://arxiv.org/abs/2611.36776)
+- **[arXiv cs.CY]** [Customer Segmentation and Purchase Prediction Using Explainable AI](https://arxiv.org/abs/2611.35373)
+- **[arXiv cs.CY]** [NFTBench: LLM Agents on Executable NFT Tasks](https://arxiv.org/abs/2611.35667)
+- **[arXiv cs.CY]** [Auditable Machine: AI Auditing for Pre-teens](https://arxiv.org/abs/2611.36017)
+- **[arXiv cs.CY]** [Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance](https://arxiv.org/abs/2611.36355)
+- **[arXiv cs.CY]** [Generative Video Anonymization: Whole-Body Identity Suppression with Scene and Action Preservation](https://arxiv.org/abs/2611.37582)
+- **[arXiv cs.CY]** [Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement](https://arxiv.org/abs/2611.37596)
+- **[arXiv cs.CY]** [Demographic bias and likelihood-ratio calibration in forensic face comparison, measured with synthetic faces and checked against real ones](https://arxiv.org/abs/2611.37694)
+- **[arXiv cs.CY]** [NudgeRank: Digital Algorithmic Nudging for Personalized Health](https://arxiv.org/abs/2407.20241)
+- **[arXiv cs.CY]** [AI-driven imitation can increase semantic diversity in news while omitting source information](https://arxiv.org/abs/2503.16021)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)
+- **[MIT Technology Review]** [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
+- **[MIT Technology Review]** [The Download: AI’s prediction revolution and Starlink’s Iran controversy](https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/)
+- **[MIT Technology Review]** [Greater Zurich: A frontier lab for physical AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/)
+- **[OpenAI News]** [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
+
+---
+
 ## 2026-11-29
 
 *No new relevant items retrieved today.*
