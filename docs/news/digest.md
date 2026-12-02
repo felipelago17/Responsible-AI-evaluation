@@ -9,6 +9,38 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-02
+
+### Official & Regulatory
+
+- **[UK AI Security Institute]** [GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date)
+- **[UK AI Security Institute]** [Letter to Prime Minister Andy Burnham from AI Security Institute](https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [The Conscience Fallacy: How AI Safety Builds the Agent It Fears](https://arxiv.org/abs/2611.38407)
+- **[arXiv cs.CY]** [Safety Benchmarks as Measurement Instruments: A Crossed Evaluation of LLM Harm Benchmarks](https://arxiv.org/abs/2611.39000)
+- **[arXiv cs.CY]** [Technology Creates a New Synchrony Advantage in Global Scientific Collaboration](https://arxiv.org/abs/2611.40074)
+- **[arXiv cs.CY]** [Public trust in generative artificial intelligence in China: A mixed-methods scale development and validation study](https://arxiv.org/abs/2611.41574)
+- **[arXiv cs.CY]** [Naming places makes AI models fabricate disaster damage](https://arxiv.org/abs/2611.38014)
+- **[arXiv cs.CY]** [Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit](https://arxiv.org/abs/2611.38418)
+- **[arXiv cs.CY]** [DIPSY: Evaluating Diagnostic Information Acquisition in LLM-Based Psychiatric Interviews](https://arxiv.org/abs/2611.38986)
+- **[arXiv cs.CY]** [Author-Stigmatising Hazards in LLM-Generated Literary Translation: Evaluation and Mitigation through Danmei-EPV](https://arxiv.org/abs/2611.39099)
+- **[arXiv cs.CY]** [What do Mayan Embeddings Capture? Overcoming the Long-Tail through Graph Topologies and Native Expert Validation](https://arxiv.org/abs/2611.39138)
+- **[arXiv cs.CY]** [LLM Information Fiduciaries Improve Negotiation Outcomes](https://arxiv.org/abs/2611.39295)
+- **[arXiv cs.CY]** [When Transparency Backfires: Corruption in Cooperative Multi-Agent Systems](https://arxiv.org/abs/2611.39305)
+- **[arXiv cs.CY]** [Measuring Argument Salience in LLM Responses](https://arxiv.org/abs/2611.39363)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)
+- **[MIT Technology Review]** [The Download: AI’s impacts on cryptography and medicine](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/)
+- **[MIT Technology Review]** [Securing the enterprise with AI detection and response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)
+- **[MIT Technology Review]** [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)
+- **[MIT Technology Review]** [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
+
+---
+
 ## 2026-11-30
 
 ### Official & Regulatory
