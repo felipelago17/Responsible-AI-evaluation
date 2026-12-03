@@ -9,6 +9,37 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-03
+
+### Official & Regulatory
+
+- **[NIST News]** [NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones](https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger)
+- **[UK AI Security Institute]** [Technical primer: The monitorability of frontier AI systems](https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems)
+- **[UK AI Security Institute]** [How AI systems are becoming harder to monitor](https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program](https://arxiv.org/abs/2612.02884)
+- **[arXiv cs.CY]** [Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning](https://arxiv.org/abs/2612.03035)
+- **[arXiv cs.CY]** [From European AI Policy to Educational Practice: Challenges and Priorities for Generative AI in Greek Higher Education](https://arxiv.org/abs/2612.03453)
+- **[arXiv cs.CY]** [Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks](https://arxiv.org/abs/2612.03791)
+- **[arXiv cs.CY]** [A Four-Condition Account for Consent's Role in Personal Information Flows](https://arxiv.org/abs/2612.03868)
+- **[arXiv cs.CY]** [Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind](https://arxiv.org/abs/2612.04312)
+- **[arXiv cs.CY]** ["I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows](https://arxiv.org/abs/2612.03914)
+- **[arXiv cs.CY]** [When EU courts ask for explanations, is XAI fit for purpose?](https://arxiv.org/abs/2612.04020)
+- **[arXiv cs.CY]** [Adaptive Generation of Bias-Eliciting Questions for LLMs](https://arxiv.org/abs/2510.12857)
+- **[arXiv cs.CY]** [When AI Fails, What Works? A Data-Driven Taxonomy of Real-World AI Risk Mitigation Strategies](https://arxiv.org/abs/2603.04259)
+- **[arXiv cs.CY]** [Same violence, different answer: how AI responds to coercive control against women across languages](https://arxiv.org/abs/2608.01436)
+- **[arXiv cs.CY]** [Beyond the Last Truffula Tree: SustainAI - A Water-Aware, Closed-Loop Framework for Environmentally Accountable AI](https://arxiv.org/abs/2609.30747)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [The Download: Nvidia’s chip smuggling admission and the noise hurting animals](https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/)
+- **[OpenAI News]** [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)
+- **[OpenAI News]** [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy)
+
+---
+
 ## 2026-12-02
 
 ### Official & Regulatory
