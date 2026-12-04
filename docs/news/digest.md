@@ -9,6 +9,35 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-04
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Visual-Intuition Machine Learning Pedagogy and Digital Architectural Agency: A Multi-Cohort Study with Longitudinal Institutional Records](https://arxiv.org/abs/2612.04653)
+- **[arXiv cs.CY]** [Network-First Alignment: Network Analytics and Predictive Contagion Dynamics for Selective Supervision of Coding Agents](https://arxiv.org/abs/2612.04738)
+- **[arXiv cs.CY]** [Large Language Models for Computational Social Science](https://arxiv.org/abs/2612.05848)
+- **[arXiv cs.CY]** [Resume optimization with large language models disrupts candidate rankings in recruitment](https://arxiv.org/abs/2612.05930)
+- **[arXiv cs.CY]** [Algorithmic Amplification on X before National Elections in Europe](https://arxiv.org/abs/2612.06041)
+- **[arXiv cs.CY]** [Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents](https://arxiv.org/abs/2612.06139)
+- **[arXiv cs.CY]** [Integrating LLM and Diffusion-Based Agents for Social Simulation](https://arxiv.org/abs/2510.16366)
+- **[arXiv cs.CY]** [The Tag is the Signal: URL-Agnostic Credibility Scoring for Messages on Telegram](https://arxiv.org/abs/2601.13294)
+- **[arXiv cs.CY]** [Theoretical Limits of Language Model Alignment](https://arxiv.org/abs/2605.07105)
+- **[arXiv cs.CY]** [Strategic Feature Selection](https://arxiv.org/abs/2606.18867)
+- **[arXiv cs.CY]** [Transplanting, inverting, and preventing a misalignment persona: LoRA versus full fine-tuning in Qwen2.5-32B](https://arxiv.org/abs/2607.04510)
+- **[arXiv cs.CY]** [Innocuous-Seeming Data, Latent Ideology: Ideological Generalisation in Finetuned LLMs](https://arxiv.org/abs/2607.14888)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [The Download: Air-breathing satellites and AI’s drug industry takeover](https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/)
+- **[MIT Technology Review]** [Rethinking governance for AI at scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)
+- **[MIT Technology Review]** [Building for two complementary modes of AI work](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)
+- **[MIT Technology Review]** [The Download: A renewables power couple and encryption alarm bells](https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/)
+- **[OpenAI News]** [How we measure alignment](https://openai.com/index/how-we-measure-alignment)
+- **[OpenAI News]** [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)
+- **[OpenAI News]** [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
+
+---
+
 ## 2026-12-03
 
 ### Official & Regulatory
