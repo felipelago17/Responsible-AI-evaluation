@@ -9,6 +9,14 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-06
+
+### Industry & Labs
+
+- **[OpenAI News]** [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)
+
+---
+
 ## 2026-12-05
 
 *No new relevant items retrieved today.*

@@ -1,4 +1,11 @@
 {
-  "date": "2026-12-05",
-  "items": []
+  "date": "2026-12-06",
+  "items": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "category": "Industry & Labs"
+    }
+  ]
 }
