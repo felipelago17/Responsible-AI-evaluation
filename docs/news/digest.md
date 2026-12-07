@@ -9,6 +9,33 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-07
+
+### Official & Regulatory
+
+- **[UK AI Security Institute]** [What have we learnt about how AI systems can influence people?](https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals](https://arxiv.org/abs/2612.06582)
+- **[arXiv cs.CY]** [The PEER HELPER Training Chatbot for Scalable Peer Advisor Training in Engineering Programs](https://arxiv.org/abs/2612.06646)
+- **[arXiv cs.CY]** [DecisionDiff: Versioned Change Control for AI-Influenced Conference Decisions](https://arxiv.org/abs/2612.06879)
+- **[arXiv cs.CY]** [Interpretable Exercise Recommendation through Stochastic Control](https://arxiv.org/abs/2612.07250)
+- **[arXiv cs.CY]** [Ambulance Dispatching Under Urban Flooding: An integrated simulation framework and MIP-Inspired Sequential Heuristic](https://arxiv.org/abs/2612.07477)
+- **[arXiv cs.CY]** [Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test](https://arxiv.org/abs/2612.07527)
+- **[arXiv cs.CY]** [A US-China Net Assessment in AI Compute](https://arxiv.org/abs/2612.07852)
+- **[arXiv cs.CY]** [What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models](https://arxiv.org/abs/2612.06496)
+- **[arXiv cs.CY]** [AI agents in the wild spontaneously develop shared vocabularies](https://arxiv.org/abs/2612.06544)
+- **[arXiv cs.CY]** [Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights](https://arxiv.org/abs/2612.07194)
+- **[arXiv cs.CY]** [Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions](https://arxiv.org/abs/2612.07865)
+- **[arXiv cs.CY]** [Virtual Urbanism: An AI-Driven Framework for Quantifying Urban Identity. A Tokyo-Based Pilot Study Using Diffusion-Generated Synthetic Environments](https://arxiv.org/abs/2601.13846)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)
+
+---
+
 ## 2026-12-06
 
 ### Industry & Labs
