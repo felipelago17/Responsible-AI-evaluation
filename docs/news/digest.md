@@ -9,6 +9,35 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-08
+
+### Official & Regulatory
+
+- **[NIST News]** [NIST Finalizes Update to Privacy Framework, Releases Version 1.1](https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11)
+- **[UK AI Security Institute]** [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Moved by Reasons: An Adaptive Method to Measure Normative Competence](https://arxiv.org/abs/2612.08465)
+- **[arXiv cs.CY]** [Societal and organisational drivers in AI safety](https://arxiv.org/abs/2612.09242)
+- **[arXiv cs.CY]** [Is Generative AI Reshaping Research Topics? Evidence from Fifteen Years of Learning Analytics](https://arxiv.org/abs/2612.09276)
+- **[arXiv cs.CY]** [Human-Oriented AI for Public Value: A Socio-Technical Framework for Designing and Governing AI Systems](https://arxiv.org/abs/2612.10890)
+- **[arXiv cs.CY]** [AI Inner Experience: Mind All Out?](https://arxiv.org/abs/2612.11272)
+- **[arXiv cs.CY]** [Every Liter Has a ZIP Code: A Spatiotemporal Assessment of U.S. Data Center Water Consumption Across Subwatersheds](https://arxiv.org/abs/2612.11647)
+- **[arXiv cs.CY]** [What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa](https://arxiv.org/abs/2612.08248)
+- **[arXiv cs.CY]** [Minimizing Polarization and Disagreement in AI-Mediated Communication](https://arxiv.org/abs/2612.08941)
+- **[arXiv cs.CY]** [Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing](https://arxiv.org/abs/2612.09082)
+- **[arXiv cs.CY]** [Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback](https://arxiv.org/abs/2612.09188)
+- **[arXiv cs.CY]** [RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents](https://arxiv.org/abs/2612.09477)
+- **[arXiv cs.CY]** [Automated Data Collection and Registration System for Politically Exposed Persons: A Solution for Financial Innovation](https://arxiv.org/abs/2612.09706)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)
+- **[MIT Technology Review]** [The Download: The retro tech revival and AI’s communication problem](https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/)
+
+---
+
 ## 2026-12-07
 
 ### Official & Regulatory
