@@ -9,6 +9,38 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-09
+
+### Official & Regulatory
+
+- **[NIST News]** [NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment](https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks)
+- **[Federal Register]** [Uniform Financial Institutions Rating System (2026-12-09)](https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system)
+- **[Federal Register]** [Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements (2026-12-09)](https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study](https://arxiv.org/abs/2612.11833)
+- **[arXiv cs.CY]** [AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation](https://arxiv.org/abs/2612.11930)
+- **[arXiv cs.CY]** [AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities](https://arxiv.org/abs/2612.12012)
+- **[arXiv cs.CY]** [Reimagining National Entrance Examinations: A Technology-Based Architecture for Secure, Fair and Resilient Examinations](https://arxiv.org/abs/2612.12534)
+- **[arXiv cs.CY]** [A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt](https://arxiv.org/abs/2612.05667)
+- **[arXiv cs.CY]** [From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations](https://arxiv.org/abs/2612.12036)
+- **[arXiv cs.CY]** [UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice](https://arxiv.org/abs/2612.12437)
+- **[arXiv cs.CY]** [Understanding the Online Incel Community: Through the Lens of Banned Users and Claimed Migration of Such Users to Dark Web](https://arxiv.org/abs/2612.13016)
+- **[arXiv cs.CY]** [Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research](https://arxiv.org/abs/2612.13140)
+- **[arXiv cs.CY]** [Ambient Scribing as a Contrast Agent for Clinical Documentation](https://arxiv.org/abs/2612.13360)
+- **[arXiv cs.CY]** [The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated](https://arxiv.org/abs/2612.13623)
+- **[arXiv cs.CY]** [The Automated but Risky Game: Modeling and Benchmarking LLM-Based Agent-to-Agent Negotiations and Transactions in Consumer Markets](https://arxiv.org/abs/2506.00073)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)
+- **[MIT Technology Review]** [Fraud prevention as a catalyst for growth](https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/)
+- **[MIT Technology Review]** [The Download: AI maps the world, and reverse game theory](https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/)
+- **[OpenAI News]** [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)
+
+---
+
 ## 2026-12-08
 
 ### Official & Regulatory
