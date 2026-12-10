@@ -9,6 +9,34 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-10
+
+### Official & Regulatory
+
+- **[UK AI Security Institute]** [Towards safer frontier AI development: our first technical best practices](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Benchmarking synthetic tabular data generators for structural coherence of behavioral and educational datasets](https://arxiv.org/abs/2612.13735)
+- **[arXiv cs.CY]** [Automated Rubric-Based Grading of Handwritten Programming Examinations with Multimodal LLMs](https://arxiv.org/abs/2612.13946)
+- **[arXiv cs.CY]** [Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis](https://arxiv.org/abs/2612.14118)
+- **[arXiv cs.CY]** [Inclusive governance for language as digital public infrastructure: A case study of the proposed Kenya language corpus framework](https://arxiv.org/abs/2612.15297)
+- **[arXiv cs.CY]** [Large language models' biased associations towards people with HIV](https://arxiv.org/abs/2612.13754)
+- **[arXiv cs.CY]** [Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations](https://arxiv.org/abs/2612.13798)
+- **[arXiv cs.CY]** [A Historical Evaluation of Main Memory Acquisition across Two Generations of Hardware and Software](https://arxiv.org/abs/2612.14015)
+- **[arXiv cs.CY]** [Collision Avoidance Driving Behavior Reference Models (CA-DBRMs): An emerging safety tool for ADS researchers, developers and regulators](https://arxiv.org/abs/2612.14304)
+- **[arXiv cs.CY]** [Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents](https://arxiv.org/abs/2612.15167)
+- **[arXiv cs.CY]** [Shared roots, national divides: Mapping the commercial data supply network for large language models](https://arxiv.org/abs/2612.15301)
+- **[arXiv cs.CY]** [Fairness in Limited Resources Settings](https://arxiv.org/abs/2602.23026)
+- **[arXiv cs.CY]** [Evaluating human-AI safety: A framework for measuring harmful capability uplift](https://arxiv.org/abs/2603.26676)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [The Download: An AI doomsday forecast and the end of gas stations](https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/)
+- **[MIT Technology Review]** [Roundtables: What’s Working, What’s Changing, What’s Next in 2027](https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/)
+
+---
+
 ## 2026-12-09
 
 ### Official & Regulatory
