@@ -9,6 +9,40 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-11
+
+### Official & Regulatory
+
+- **[Federal Register]** [Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals)
+- **[Federal Register]** [Reducing Federal Burden for Head Start Programs (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Caught on Camera: Toward Evaluating and Defending On-screen Deepfakes With Mobile and Wearable Camera Devices](https://arxiv.org/abs/2612.15512)
+- **[arXiv cs.CY]** [Learning Analytics and Student Success: A Framework for Identifying Engagement Profiles](https://arxiv.org/abs/2612.15516)
+- **[arXiv cs.CY]** [Intercept Shift, Not Loading Drift: A Pre-Registered Decomposition of Deny-Feelings Effects on Functional AI-Wellbeing Metrics](https://arxiv.org/abs/2612.15524)
+- **[arXiv cs.CY]** [VAIA Finance Readiness Benchmark: A Comprehensive Evaluation Framework for Enterprise Finance and Sustainability](https://arxiv.org/abs/2612.15526)
+- **[arXiv cs.CY]** [Breaking disciplinary silos in elementary education: a case study leveraging large language models](https://arxiv.org/abs/2612.15531)
+- **[arXiv cs.CY]** [Political Bias in Large Language Models Is a Curve, Not a Point](https://arxiv.org/abs/2612.15539)
+- **[arXiv cs.CY]** [Plausible but Not Valid: Why Negotiation Evaluation Needs Counterparties That Respond](https://arxiv.org/abs/2612.15548)
+- **[arXiv cs.CY]** [GLAT-CN: Nationwide Validation of the Chinese Generative AI Literacy Assessment Test among Higher Education Students](https://arxiv.org/abs/2612.15551)
+- **[arXiv cs.CY]** [Science Superpowers, tested with itself: a pre-registered ablation of a pre-registration workflow for AI research agents](https://arxiv.org/abs/2612.15554)
+- **[arXiv cs.CY]** [Evaluating the Impact of Gender on Facial Expression Recognition](https://arxiv.org/abs/2612.15560)
+- **[arXiv cs.CY]** [Compute buys capacity, not honesty: the time and requirements for raising alignment](https://arxiv.org/abs/2612.15899)
+- **[arXiv cs.CY]** [Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems](https://arxiv.org/abs/2612.16180)
+
+### Think Tanks & Policy
+
+- **[CSET]** [Who Do Americans Trust to Verify We’re Human Online?](https://cset.georgetown.edu/article/who-do-americans-trust-to-verify-were-human-online/)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)
+- **[MIT Technology Review]** [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/)
+- **[Anthropic News]** [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
+
+---
+
 ## 2026-12-10
 
 ### Official & Regulatory
