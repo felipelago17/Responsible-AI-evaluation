@@ -9,6 +9,33 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-15
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [A mathematical treatment of idea prioritisation methods](https://arxiv.org/abs/2612.17361)
+- **[arXiv cs.CY]** [Rethinking Content Moderation via Severity-Aware Ranking](https://arxiv.org/abs/2612.17365)
+- **[arXiv cs.CY]** [Inverse Student Simulation for Validating Structured Student-State Representations](https://arxiv.org/abs/2612.17374)
+- **[arXiv cs.CY]** [A Qualitative Study of Ethical Practices in Production Machine Learning Systems](https://arxiv.org/abs/2612.17391)
+- **[arXiv cs.CY]** [From Bottleneck to Resolution: A Cross-Cultural Study of Behavioral Competency in Software Engineering Students](https://arxiv.org/abs/2612.17413)
+- **[arXiv cs.CY]** [Learning from Psychology to Understand AI Agent Civilizations](https://arxiv.org/abs/2612.17437)
+- **[arXiv cs.CY]** [The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation](https://arxiv.org/abs/2612.17438)
+- **[arXiv cs.CY]** [Classifying and Explaining Treatment Access for Children with Visual Disability in India: A Machine Learning and Fairness Auditing Study](https://arxiv.org/abs/2612.17455)
+- **[arXiv cs.CY]** [Towards Fully Automated Peer Review? Evidence from ICLR 2026 on How LLM Use Is Reshaping the Knowledge Politics of Peer Review Processes](https://arxiv.org/abs/2612.18410)
+- **[arXiv cs.CY]** [Co-Creating Responsible AI for Public Safety: A Mixed-Method Approach Toward Understanding Stakeholder Perceptions](https://arxiv.org/abs/2612.18624)
+- **[arXiv cs.CY]** [Animarium: an open, reproducible pipeline for synthetic populations of Italian cities --- from ISTAT sources to open data](https://arxiv.org/abs/2612.17351)
+- **[arXiv cs.CY]** [Mental Health Behavior Report](https://arxiv.org/abs/2612.17403)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)
+- **[MIT Technology Review]** [The Download: AI clones of doctors and not-quite-breakthroughs](https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/)
+- **[MIT Technology Review]** [Doctors are getting paid $500 an hour to create AI clones of themselves](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/)
+- **[OpenAI News]** [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)
+- **[OpenAI News]** [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api)
+
+---
+
 ## 2026-12-13
 
 *No new relevant items retrieved today.*
