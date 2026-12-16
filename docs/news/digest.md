@@ -11,30 +11,30 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 <!-- DIGEST_START -->
 ## 2026-12-16
 
+### Official & Regulatory
+
+- **[Federal Register]** [Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights (2026-12-16)](https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights)
+
 ### Research & Evaluation
 
-- **[arXiv cs.CY]** [From Predictive Evidence to Ethical Judgment: A Retrospective Audit of Automobile Insurance Models](https://arxiv.org/abs/2612.20338)
-- **[arXiv cs.CY]** [SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment](https://arxiv.org/abs/2612.21973)
-- **[arXiv cs.CY]** [Wireless Communication Researchers in the Era of AI Agents: An Analysis of Online Survey Results](https://arxiv.org/abs/2612.22136)
-- **[arXiv cs.CY]** [TUPaIR: Tenant Unaware Prediction and Informed Routing for Canvassing Households at Risk for Eviction](https://arxiv.org/abs/2612.22619)
-- **[arXiv cs.CY]** [Pondering the Future of Chemical Research Amid the Wider Adoption of Artificial Intelligence Technologies](https://arxiv.org/abs/2612.19186)
-- **[arXiv cs.CY]** [Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences](https://arxiv.org/abs/2612.19448)
-- **[arXiv cs.CY]** [Quantum Computational Thinking: A Conceptual Exploration](https://arxiv.org/abs/2612.19567)
-- **[arXiv cs.CY]** [Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training](https://arxiv.org/abs/2612.20208)
-- **[arXiv cs.CY]** [SuiChat-CN: A Chinese Dataset for Suicide Risk Assessment in Public Telegram Group Chats](https://arxiv.org/abs/2612.20388)
-- **[arXiv cs.CY]** [Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents](https://arxiv.org/abs/2612.21325)
-- **[arXiv cs.CY]** ["What We See Are Just Data": Interpretive Misalignment in Compulsory, High-Stakes Continuous Sensing](https://arxiv.org/abs/2612.21335)
-- **[arXiv cs.CY]** [From Persuasion to Unauthorized Action: Agent-Targeted Social Engineering in Organizational AI Systems](https://arxiv.org/abs/2612.21905)
-
-### Think Tanks & Policy
-
-- **[CSET]** [CSET Research Fellow Sam Bresnick Testifies Before U.S. House Foreign Affairs Subcommittee on South and Central Asia](https://cset.georgetown.edu/article/cset-research-fellow-sam-bresnick-testifies-before-u-s-house-foreign-affairs-subcommittee-on-south-and-central-asia/)
+- **[arXiv cs.CY]** [The Social Mind of LLMs: Psychometric and Decision Bias Profiling of Large Language Models](https://arxiv.org/abs/2612.23021)
+- **[arXiv cs.CY]** [Same Polls, Different Forecasts: AI Assistants and Prediction Markets before Brazil's 2026 First Round](https://arxiv.org/abs/2612.23022)
+- **[arXiv cs.CY]** [Characterizing LLM Artificial Societies with the Standard Cross-Cultural Sample](https://arxiv.org/abs/2612.23033)
+- **[arXiv cs.CY]** [AI Disruption and Falling Costs in Theory Research](https://arxiv.org/abs/2612.23038)
+- **[arXiv cs.CY]** [Barriers to Scaling AI Companion Evaluations](https://arxiv.org/abs/2612.23067)
+- **[arXiv cs.CY]** [Names Without Mandates: Who Answers When Machines Act in Someone's Name, from AI Agents to Robots and Autonomous Vehicles](https://arxiv.org/abs/2612.23936)
+- **[arXiv cs.CY]** [Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers](https://arxiv.org/abs/2612.24037)
+- **[arXiv cs.CY]** [The Politics of Verification in Frontier AI Governance](https://arxiv.org/abs/2612.24531)
+- **[arXiv cs.CY]** [Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs](https://arxiv.org/abs/2612.25052)
+- **[arXiv cs.CY]** [Public Sentiment Analysis of Traffic Management Policies in Knoxville: A Social Media Driven Study](https://arxiv.org/abs/2512.03103)
+- **[arXiv cs.CY]** [From dietary data to dietary decisions: building reliable agentic AI systems for precision nutrition](https://arxiv.org/abs/2612.22979)
+- **[arXiv cs.CY]** [Self-Evolving LLM Counseling Agents with Auditable Human-in-the-Loop Control](https://arxiv.org/abs/2612.23032)
 
 ### Industry & Labs
 
-- **[MIT Technology Review]** [The Download: Teaching robots to move and the AI clone economy](https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/)
-- **[MIT Technology Review]** [AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)
-- **[OpenAI News]** [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)
+- **[MIT Technology Review]** [Bots have taken over the internet. The data confirms it](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/)
+- **[MIT Technology Review]** [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/)
+- **[Anthropic News]** [We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.](https://www.anthropic.com/news/model-hardware-standard-arm)
 
 ---
 
