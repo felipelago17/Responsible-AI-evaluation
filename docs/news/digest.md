@@ -9,6 +9,34 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-17
+
+### Official & Regulatory
+
+- **[Federal Register]** [Forensic Practices in Deepfake Detection (2026-12-17)](https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible](https://arxiv.org/abs/2612.25166)
+- **[arXiv cs.CY]** [From Population Patterns to Individual Insights: Predicting and Interpreting School Withdrawal with Machine Learning](https://arxiv.org/abs/2612.25168)
+- **[arXiv cs.CY]** [FirmSafeEval: A Framework for Inconsistency Reporting in Multilingual Safety Evaluations](https://arxiv.org/abs/2612.25178)
+- **[arXiv cs.CY]** [AI in IR: Replicating International Relations Experiments on Large Language Models](https://arxiv.org/abs/2612.25204)
+- **[arXiv cs.CY]** [Heat Resilience in Sight: Climate-Conditioned Thermal Affordance of Streetscapes Across Cities and Seasons](https://arxiv.org/abs/2612.25211)
+- **[arXiv cs.CY]** [Adding AI Advice to Trading Interfaces Induces Overtrading and Reduces Investor Welfare](https://arxiv.org/abs/2612.25213)
+- **[arXiv cs.CY]** [From "not my code" to "this code is mine": CS1 Student Ownership Dispositions Using Generative AI](https://arxiv.org/abs/2612.25229)
+- **[arXiv cs.CY]** [Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents](https://arxiv.org/abs/2612.25240)
+- **[arXiv cs.CY]** [TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale](https://arxiv.org/abs/2612.25483)
+- **[arXiv cs.CY]** [Automating a Content-Analysis Codebook for Bodily Exposure in Brand Imagery: Post-Grouped Splits, Codebook-Aligned Person Gating, and Held-Out-Brand Evaluation](https://arxiv.org/abs/2612.25484)
+- **[arXiv cs.CY]** [Learning to Make a Machine See: An Open-Ended Approach to Undergraduate Computer Vision Education](https://arxiv.org/abs/2612.25519)
+- **[arXiv cs.CY]** [Benchmark-oriented learning in an Algorithmic Information Theory course](https://arxiv.org/abs/2612.26780)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/)
+- **[MIT Technology Review]** [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)
+
+---
+
 ## 2026-12-16
 
 ### Official & Regulatory
