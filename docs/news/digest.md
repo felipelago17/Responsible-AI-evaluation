@@ -9,6 +9,38 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-18
+
+### Official & Regulatory
+
+- **[NIST News]** [NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence](https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Every Stop Counts, Even the Illegal Ones: Passenger Demand from Bus CCTV and Telematics in Nairobi and Kigali](https://arxiv.org/abs/2612.27241)
+- **[arXiv cs.CY]** [Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students](https://arxiv.org/abs/2612.27893)
+- **[arXiv cs.CY]** [Rethinking Standard Compliance in the LLM Era](https://arxiv.org/abs/2612.28136)
+- **[arXiv cs.CY]** [An Ethical Standard for AI-led Interviews](https://arxiv.org/abs/2612.28497)
+- **[arXiv cs.CY]** [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743)
+- **[arXiv cs.CY]** [A Trust Map for AI: Approaching Trustworthy AI as a Socio-Technical Research Practice](https://arxiv.org/abs/2612.28843)
+- **[arXiv cs.CY]** [The Escalation Dynamics of Social Unrest and Protest](https://arxiv.org/abs/2612.29215)
+- **[arXiv cs.CY]** [Coordinating AI Agent Emergency Shutdowns](https://arxiv.org/abs/2612.29291)
+- **[arXiv cs.CY]** [GPU Cybersecurity in Intelligent Transportation Systems and Beyond: An Overlooked Critical Concern](https://arxiv.org/abs/2612.27493)
+- **[arXiv cs.CY]** [A Description is Worth a Million Clicks](https://arxiv.org/abs/2612.27582)
+- **[arXiv cs.CY]** [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](https://arxiv.org/abs/2612.27710)
+- **[arXiv cs.CY]** [Schemas of Suspicion: Human assertions of suspicious behavior on Reddit](https://arxiv.org/abs/2612.27741)
+
+### Think Tanks & Policy
+
+- **[CSET]** [4 Ways the Emerging Technology Observatory Supported Tech Policymaking in 2026](https://cset.georgetown.edu/article/4-ways-the-emerging-technology-observatory-supported-tech-policymaking-in-2026/)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [The shocking methane math of the data center boom](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/)
+- **[MIT Technology Review]** [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/)
+
+---
+
 ## 2026-12-17
 
 ### Official & Regulatory
