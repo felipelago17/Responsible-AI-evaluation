@@ -9,6 +9,19 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-19
+
+### Official & Regulatory
+
+- **[NIST News]** [NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida](https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida)
+- **[Federal Register]** [Notice Announcing Upward Bound Program Competition (2026-12-21)](https://www.federalregister.gov/documents/2026/12/21/2026-25945/notice-announcing-upward-bound-program-competition)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [The Download: Changing Hollywood’s longevity narrative](https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/)
+
+---
+
 ## 2026-12-18
 
 ### Official & Regulatory
