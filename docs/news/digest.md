@@ -9,6 +9,30 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-21
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Workshop on Efficiency, Longevity, and Circularity for more sustainable cOMputing (WELCom) 2027](https://arxiv.org/abs/2612.29451)
+- **[arXiv cs.CY]** [HumAInFlow: A No-Code Tool for Socio-Technical Process Simulation and Fairness Analysis](https://arxiv.org/abs/2612.29467)
+- **[arXiv cs.CY]** [Developing a Super Intelligence (SI) agent system for NCNR tools and data](https://arxiv.org/abs/2612.29481)
+- **[arXiv cs.CY]** [Agentic Process Patterns: Teaching Students to Solve Timeless Challenges](https://arxiv.org/abs/2612.29483)
+- **[arXiv cs.CY]** [An AI-Based Virtual Client for Educational Role-Playing in the Training of Online Counselors](https://arxiv.org/abs/2612.29487)
+- **[arXiv cs.CY]** [Auditing Mathematics Curriculum for AI-Era Scientific Practices: A Generative-AI-Assisted Framework](https://arxiv.org/abs/2612.30135)
+- **[arXiv cs.CY]** [S2Bench: Evaluating Large Language Models for Survey-Grounded Social Simulation](https://arxiv.org/abs/2612.30427)
+- **[arXiv cs.CY]** [Extending SFS Scholarships to Community Colleges: Experiences with a New Pathway](https://arxiv.org/abs/2612.30768)
+- **[arXiv cs.CY]** [The Responsible XAI Framework: Operationalizing Justice Assumptions in the Technical Design and Evaluation of Explainable AI (XAI)](https://arxiv.org/abs/2612.30772)
+- **[arXiv cs.CY]** [Closing the AI Trust Gap: An End-to-End Framework for Human-Centred Evaluation and Assurance](https://arxiv.org/abs/2612.30974)
+- **[arXiv cs.CY]** [Governed Generation Compared Against High-Quality Instructional Materials: An Expert Test of Grade 6 Mathematics Lessons](https://arxiv.org/abs/2612.31081)
+- **[arXiv cs.CY]** [Converging Evidence for AI's Role in Reshaping Empirical Research Practices](https://arxiv.org/abs/2612.31175)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [The Download: AI’s hidden methane problem and our hunt for young innovators](https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/)
+- **[MIT Technology Review]** [The six worst technologies of 2026](https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/)
+
+---
+
 ## 2026-12-20
 
 *No new relevant items retrieved today.*
