@@ -9,6 +9,34 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-22
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Empirical Evaluation of the Elephant--Goldfish Interaction Model in Undergraduate Agentic Software Engineering](https://arxiv.org/abs/2612.31409)
+- **[arXiv cs.CY]** [There are only Three Examples in Machine Ethics](https://arxiv.org/abs/2612.31435)
+- **[arXiv cs.CY]** [Beyond the Fence Line: The Land Use Impact of AI Datacenters](https://arxiv.org/abs/2612.31883)
+- **[arXiv cs.CY]** [Inside the Hive Mind: Mining Reddit Discussions to Characterize Public Perception of Cybersecurity](https://arxiv.org/abs/2612.32270)
+- **[arXiv cs.CY]** [Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data](https://arxiv.org/abs/2612.32645)
+- **[arXiv cs.CY]** [From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation](https://arxiv.org/abs/2612.34021)
+- **[arXiv cs.CY]** [SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education](https://arxiv.org/abs/2612.34661)
+- **[arXiv cs.CY]** [How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality](https://arxiv.org/abs/2612.35349)
+- **[arXiv cs.CY]** [Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review](https://arxiv.org/abs/2612.31382)
+- **[arXiv cs.CY]** [Rethinking uncertain geographic context and scale in urban trajectory data through hybrid quantum range queries](https://arxiv.org/abs/2612.31422)
+- **[arXiv cs.CY]** [OrdersLab: Proactive and Self-Evolving LLM Agents for Long-Horizon Social Evolution](https://arxiv.org/abs/2612.32086)
+- **[arXiv cs.CY]** [The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling](https://arxiv.org/abs/2612.32296)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [The Download: The year’s worst tech and biology’s AI reckoning](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/)
+- **[MIT Technology Review]** [AI in science: 5 existential questions, answered](https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/)
+- **[MIT Technology Review]** [MIT Technology Review’s most popular stories of 2026](https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/)
+- **[MIT Technology Review]** [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)
+- **[Google DeepMind Blog]** [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+- **[Anthropic News]** [What we learned from holding a new frontier model back from capabilities research for 14 days.](https://www.anthropic.com/news/piloting-a-speed-limit)
+
+---
+
 ## 2026-12-21
 
 ### Research & Evaluation
