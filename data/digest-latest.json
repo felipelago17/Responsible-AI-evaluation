@@ -1,623 +1,587 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
-      "title": "Empirical Evaluation of the Elephant--Goldfish Interaction Model in Undergraduate Agentic Software Engineering",
-      "url": "https://arxiv.org/abs/2612.31409",
+      "title": "AIrtist: Agentic Concept Development for Contemporary-Art Installations",
+      "url": "https://arxiv.org/abs/2612.35548",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "There are only Three Examples in Machine Ethics",
-      "url": "https://arxiv.org/abs/2612.31435",
+      "title": "A Confucian Relational Responsibility Framework for AI Governance",
+      "url": "https://arxiv.org/abs/2612.35580",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Beyond the Fence Line: The Land Use Impact of AI Datacenters",
-      "url": "https://arxiv.org/abs/2612.31883",
+      "title": "Assessing School Vulnerability to Climate Extremes and Atmospheric Pollution: A Multi-hazard Geospatial Framework",
+      "url": "https://arxiv.org/abs/2612.35588",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Inside the Hive Mind: Mining Reddit Discussions to Characterize Public Perception of Cybersecurity",
-      "url": "https://arxiv.org/abs/2612.32270",
+      "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
+      "url": "https://arxiv.org/abs/2612.36904",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data",
-      "url": "https://arxiv.org/abs/2612.32645",
+      "title": "Strategic opacity as a safeguard against gaming in AI-assisted peer review",
+      "url": "https://arxiv.org/abs/2612.37574",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation",
-      "url": "https://arxiv.org/abs/2612.34021",
+      "title": "Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors",
+      "url": "https://arxiv.org/abs/2612.35764",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education",
-      "url": "https://arxiv.org/abs/2612.34661",
+      "title": "Where AI Assurance Ends: Designing Forensic Readiness into AI Systems",
+      "url": "https://arxiv.org/abs/2612.35813",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
-      "url": "https://arxiv.org/abs/2612.35349",
+      "title": "Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children",
+      "url": "https://arxiv.org/abs/2612.36039",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "url": "https://arxiv.org/abs/2612.31382",
+      "title": "Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map",
+      "url": "https://arxiv.org/abs/2612.36061",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Rethinking uncertain geographic context and scale in urban trajectory data through hybrid quantum range queries",
-      "url": "https://arxiv.org/abs/2612.31422",
+      "title": "Decision Model for Automatic Short Answer Grading",
+      "url": "https://arxiv.org/abs/2612.36396",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "OrdersLab: Proactive and Self-Evolving LLM Agents for Long-Horizon Social Evolution",
-      "url": "https://arxiv.org/abs/2612.32086",
+      "title": "Weighing the scales: Language models as judges of regulatory impact assessments",
+      "url": "https://arxiv.org/abs/2612.37043",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
-      "url": "https://arxiv.org/abs/2612.32296",
+      "title": "More Than Meets the Label: An Outlet-Level Framework for Estimands, Inference and Evaluation in Source-Labeled News",
+      "url": "https://arxiv.org/abs/2612.37174",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Framing substitution and proxy confidence: a qualitative study of medical students' LLM use during clerkships",
-      "url": "https://arxiv.org/abs/2612.32562",
+      "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
+      "url": "https://arxiv.org/abs/2612.37190",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Avatars as a Medium for Anonymized Sharing of Personal Testimonials. Perceived Authenticity, Empathy, and Prosocial Outcomes",
-      "url": "https://arxiv.org/abs/2612.32594",
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "url": "https://arxiv.org/abs/2612.37735",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "One-Pass Certified and Adaptive Network Intrusion Detection under Cost-Weighted Threat Models",
-      "url": "https://arxiv.org/abs/2612.32884",
+      "title": "Synthetic social data: trials and tribulations",
+      "url": "https://arxiv.org/abs/2510.19952",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Witnessing AI Execution: Location Assurance for Datacentre Workloads",
-      "url": "https://arxiv.org/abs/2612.33292",
+      "title": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+      "url": "https://arxiv.org/abs/2603.26673",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Should We Let the LLM Decide? Diagnosing How Model Priors Bias Annotations and Downstream Estimates",
-      "url": "https://arxiv.org/abs/2612.33457",
+      "title": "World Artificial Intelligence Cooperation Organization (WAICO): Mapping an Emerging Institution in the Global AI Governance Regime Complex",
+      "url": "https://arxiv.org/abs/2606.23860",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Source Presentation Effects in AI-Assisted Fact-Checking of Political News: Impacts on Transparency, Fairness, and Effectiveness",
-      "url": "https://arxiv.org/abs/2612.33661",
+      "title": "CompanionHarm: A Multi-Turn Benchmark for Detecting Harms in Real-World AI Companion Conversations",
+      "url": "https://arxiv.org/abs/2608.25377",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Automated Collection of Data on Occupational Regulation Using AI Agents",
-      "url": "https://arxiv.org/abs/2612.33717",
+      "title": "Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following",
+      "url": "https://arxiv.org/abs/2505.02763",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary",
-      "url": "https://arxiv.org/abs/2612.33806",
+      "title": "Revisiting Some Misconceptions and Limitations Regarding Algorithmic Fairness",
+      "url": "https://arxiv.org/abs/2506.12556",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "A Policy-as-Code Framework for CRA and NIS2 Compliance Tracking: Design and Early Deployment in a National Public-Sector Pilot",
-      "url": "https://arxiv.org/abs/2612.33848",
+      "title": "Human-AI Interactions and the Psychological Triad: A Multi-Domain Survey of Cognitive, Behavioral, and Emotional Impacts",
+      "url": "https://arxiv.org/abs/2510.17753",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
-      "url": "https://arxiv.org/abs/2612.33857",
+      "title": "Beyond Pairwise Distance: Cognitive Traversal Distance as a Holistic Measure of Scientific Novelty",
+      "url": "https://arxiv.org/abs/2602.06607",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Locks Leave Footprints: Learning Where and How to Open Simple Password-Locked Sandbagging Models Without the Password or Labels",
-      "url": "https://arxiv.org/abs/2612.33995",
+      "title": "How Does \"English (US)\" Become the Default? Triangulating Structural Bias Across the LLM Pipeline",
+      "url": "https://arxiv.org/abs/2604.04204",
       "source": "arXiv cs.CY",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Language Models as Observers of Their Own Bias",
-      "url": "https://arxiv.org/abs/2612.34280",
-      "source": "arXiv cs.CY",
-      "category": "Research & Evaluation"
-    },
-    {
-      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-      "url": "https://arxiv.org/abs/2612.34295",
-      "source": "arXiv cs.CY",
-      "category": "Research & Evaluation"
-    },
-    {
-      "title": "CliSO: An Ontology for Climate Services, from Climate Data to Hazards, Impacts and Risk",
-      "url": "https://arxiv.org/abs/2612.34453",
-      "source": "arXiv cs.CY",
-      "category": "Research & Evaluation"
-    },
-    {
-      "title": "Plausible but Wrong: A Statistical Evaluation of GPT Models on High-Stakes Migration Statistics",
-      "url": "https://arxiv.org/abs/2612.34578",
-      "source": "arXiv cs.CY",
-      "category": "Research & Evaluation"
-    },
-    {
-      "title": "A sociotechnical analysis of the influence of the Santos Dumont supercomputer on Brazilian scientific production and collaboration",
-      "url": "https://arxiv.org/abs/2612.35005",
-      "source": "arXiv cs.CY",
-      "category": "Research & Evaluation"
-    },
-    {
-      "title": "Brokerage in the Black Box: Swing States, Strategic Ambiguity, and the Global Politics of AI Governance",
-      "url": "https://arxiv.org/abs/2601.06412",
-      "source": "arXiv cs.CY",
-      "category": "Research & Evaluation"
-    },
-    {
-      "title": "Seeking Human Security Consensus: A Unified Value Scale for Generative AI Value Safety",
-      "url": "https://arxiv.org/abs/2601.09112",
-      "source": "arXiv cs.CY",
-      "category": "Research & Evaluation"
-    },
-    {
-      "title": "Learning by Collaborating in the Age of AI: Research Mentorship for Polymathic, Workflow-Centered Science",
-      "url": "https://arxiv.org/abs/2610.34606",
-      "source": "arXiv cs.CY",
-      "category": "Research & Evaluation"
-    },
-    {
-      "title": "LibSeeker: Compilation Unit-Aware Library Identification for Statically Linked Binaries",
-      "url": "https://arxiv.org/abs/2612.31442",
+      "title": "Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools",
+      "url": "https://arxiv.org/abs/2612.35590",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Holding the Ground: Context-Grounded, Closed-Loop LLM Orchestration of Endpoint Security Through AI-Free Agents",
-      "url": "https://arxiv.org/abs/2612.31458",
+      "title": "CATA-KEY: Compromise-Aware Trust-Adaptive Authenticated Key Establishment Framework for Smart Grids",
+      "url": "https://arxiv.org/abs/2612.35711",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "From Prompts to Payloads: The Evolution of LLM-Powered Offensive Cyber Operations",
-      "url": "https://arxiv.org/abs/2612.31460",
+      "title": "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
+      "url": "https://arxiv.org/abs/2612.35739",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
-      "url": "https://arxiv.org/abs/2612.31553",
+      "title": "A Privacy Washing Evaluation Framework",
+      "url": "https://arxiv.org/abs/2612.35929",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "PICLAlign: Safety Alignment for Parametric In-Context Learning",
-      "url": "https://arxiv.org/abs/2612.31772",
+      "title": "HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?",
+      "url": "https://arxiv.org/abs/2612.36015",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Watch this Space: Benchmarking Security Tools for AI Model Integration",
-      "url": "https://arxiv.org/abs/2612.31881",
+      "title": "Beyond the Trust Boundary: A Large-Scale Security Measurement of gRPC Deployments in the Wild",
+      "url": "https://arxiv.org/abs/2612.36058",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "LegoMark: Efficient and Traceable Black-Box Watermarks for Federated Fine-Tuning",
-      "url": "https://arxiv.org/abs/2612.31984",
+      "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+      "url": "https://arxiv.org/abs/2612.36131",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Recovering Apple's Prompt-Engineering Layer: Architecture and Security Analysis of On-Device Foundation Models",
-      "url": "https://arxiv.org/abs/2612.32317",
+      "title": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
+      "url": "https://arxiv.org/abs/2612.36208",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Surrogate-Based Protection Against System Prompt Leakage in Third-Party LLM Services",
-      "url": "https://arxiv.org/abs/2612.32338",
+      "title": "CHIRP: Action-Stream Watermarking for Vision-Language-Action Policy Provenance",
+      "url": "https://arxiv.org/abs/2612.36473",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "CAMERA: Cyber Attack ModEling and Risk Analysis for Power Grids with Distributed Energy Resources",
-      "url": "https://arxiv.org/abs/2612.32375",
+      "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+      "url": "https://arxiv.org/abs/2612.36512",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Verifiable Sampling for Large Language Models",
-      "url": "https://arxiv.org/abs/2612.32467",
+      "title": "Malware Family Classification, Temporal Robustness, and Multi-Label Capability Detection on the MABEL Benchmark",
+      "url": "https://arxiv.org/abs/2612.36612",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
-      "url": "https://arxiv.org/abs/2612.32569",
+      "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+      "url": "https://arxiv.org/abs/2612.36688",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Security Challenges and Malicious Skills in AI Agent Ecosystems",
-      "url": "https://arxiv.org/abs/2612.32876",
+      "title": "S3C2 Summit 2026-02: Industry Secure Supply Chain Summit",
+      "url": "https://arxiv.org/abs/2612.37007",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Survey of AI and Security in FPGA-Enabled Systems: Instrument, Hosted Asset, and Guardian",
-      "url": "https://arxiv.org/abs/2612.32922",
+      "title": "Shamir's Secret Sharing Is Locally Leakage Resilient at Any Positive Reconstruction Rate",
+      "url": "https://arxiv.org/abs/2612.37095",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Multiplayer Lotteries Without Advanced Cryptography",
-      "url": "https://arxiv.org/abs/2612.32948",
+      "title": "TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking",
+      "url": "https://arxiv.org/abs/2612.37299",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon",
-      "url": "https://arxiv.org/abs/2612.33042",
+      "title": "From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage",
+      "url": "https://arxiv.org/abs/2612.37414",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study",
-      "url": "https://arxiv.org/abs/2612.33110",
+      "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+      "url": "https://arxiv.org/abs/2612.37432",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Defending LLM Agents That Write to Industrial Controllers",
-      "url": "https://arxiv.org/abs/2612.33286",
+      "title": "A Security Monitoring and Analysis Architecture for IoT",
+      "url": "https://arxiv.org/abs/2612.37590",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications",
-      "url": "https://arxiv.org/abs/2612.33376",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "url": "https://arxiv.org/abs/2612.37651",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
-      "url": "https://arxiv.org/abs/2612.33442",
+      "title": "FRESCO: Evaluating Authorization Freshness Across Independently Committing Systems in Banking and Insurance",
+      "url": "https://arxiv.org/abs/2612.35541",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Absence Is Not Permission: Completeness Failures in Financial AI Agents",
-      "url": "https://arxiv.org/abs/2612.33455",
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.35728",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "IDS-LLMBench: Benchmarking Different Large Language Models for Network Intrusion Detection",
-      "url": "https://arxiv.org/abs/2612.33507",
+      "title": "Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study",
+      "url": "https://arxiv.org/abs/2612.35982",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Remembering Who to Trust: A Human-in-the-Loop File Access Approval System with an Adaptive Trust Model for Linux",
-      "url": "https://arxiv.org/abs/2612.33557",
+      "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+      "url": "https://arxiv.org/abs/2612.36128",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow",
-      "url": "https://arxiv.org/abs/2612.33582",
+      "title": "Quantum Bitcoin: Quantum Work with Classical Verification",
+      "url": "https://arxiv.org/abs/2612.36291",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "H-SCORE: Automated Scoring and Prioritization of Hardware and Firmware Vulnerabilities",
-      "url": "https://arxiv.org/abs/2612.33715",
+      "title": "Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization",
+      "url": "https://arxiv.org/abs/2612.37383",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "M(IS)USE: Measuring Unrequested Data Access and Actions by Proactive AI Assistants",
-      "url": "https://arxiv.org/abs/2612.33818",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "https://arxiv.org/abs/2612.37731",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Watermarking Values, Not Tokens: Distribution-Free Verification for LLM Time-Series Forecasts",
-      "url": "https://arxiv.org/abs/2612.34075",
+      "title": "Memory Backdoor Attacks on Neural Networks",
+      "url": "https://arxiv.org/abs/2411.14516",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Private and Verifiable Execution at the Edge: A Defense-in-Depth Architecture for Trusted Computing",
-      "url": "https://arxiv.org/abs/2612.34087",
+      "title": "PMDetector: Detecting Price Manipulation in DeFi using Large Language Models and Program Analysis",
+      "url": "https://arxiv.org/abs/2510.21272",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models",
-      "url": "https://arxiv.org/abs/2612.34134",
+      "title": "Beyond Detection: A Comprehensive Benchmark and Study on Representation Learning for Fine-Grained Webshell Family Classification",
+      "url": "https://arxiv.org/abs/2512.05288",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "SoK: How Smart Pointers Go Wrong - Risks to Spatial Memory Safety in Rust",
-      "url": "https://arxiv.org/abs/2612.34246",
+      "title": "Omni-Safety under Cross-Modality Conflict: Vulnerabilities, Dynamics Mechanisms, and Efficient Alignment",
+      "url": "https://arxiv.org/abs/2602.10161",
       "source": "arXiv cs.CR",
       "category": "Research & Evaluation"
     },
     {
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "url": "https://arxiv.org/abs/2612.31455",
+      "title": "SRCode: Learning to Generate Secure Code via Token-Level Rewards",
+      "url": "https://arxiv.org/abs/2602.23407",
+      "source": "arXiv cs.CR",
+      "category": "Research & Evaluation"
+    },
+    {
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "url": "https://arxiv.org/abs/2612.35591",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "url": "https://arxiv.org/abs/2612.31466",
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "url": "https://arxiv.org/abs/2612.35695",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "url": "https://arxiv.org/abs/2612.31511",
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "url": "https://arxiv.org/abs/2612.35709",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-      "url": "https://arxiv.org/abs/2612.31562",
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "url": "https://arxiv.org/abs/2612.35713",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
-      "url": "https://arxiv.org/abs/2612.31608",
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "url": "https://arxiv.org/abs/2612.35735",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
-      "url": "https://arxiv.org/abs/2612.31632",
+      "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.35740",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
-      "url": "https://arxiv.org/abs/2612.31674",
+      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+      "url": "https://arxiv.org/abs/2612.35756",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
-      "url": "https://arxiv.org/abs/2612.31742",
+      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+      "url": "https://arxiv.org/abs/2612.35807",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
-      "url": "https://arxiv.org/abs/2612.31743",
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "url": "https://arxiv.org/abs/2612.35823",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering",
-      "url": "https://arxiv.org/abs/2612.31769",
+      "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
+      "url": "https://arxiv.org/abs/2612.35844",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Prompt Injection That Survives Recovery in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.31782",
+      "title": "Arrow Flow Matching for Reaction Mechanisms",
+      "url": "https://arxiv.org/abs/2612.35855",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
-      "url": "https://arxiv.org/abs/2612.31799",
+      "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+      "url": "https://arxiv.org/abs/2612.35873",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage",
-      "url": "https://arxiv.org/abs/2612.31805",
+      "title": "Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching",
+      "url": "https://arxiv.org/abs/2612.35874",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.31822",
+      "title": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+      "url": "https://arxiv.org/abs/2612.35887",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
-      "url": "https://arxiv.org/abs/2612.31832",
+      "title": "Seeing Beyond the Target: Guiding Multimodal Lifelong Navigation with Visual Context",
+      "url": "https://arxiv.org/abs/2612.35901",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models",
-      "url": "https://arxiv.org/abs/2612.31834",
+      "title": "From Skill Representations to Coaching Decisions: A Skill-Conditioned Policy for Real-Time Instruction",
+      "url": "https://arxiv.org/abs/2612.35964",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests",
-      "url": "https://arxiv.org/abs/2612.31884",
+      "title": "Efficient Prover-Estimator Debate",
+      "url": "https://arxiv.org/abs/2612.35987",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering",
-      "url": "https://arxiv.org/abs/2612.31885",
+      "title": "Homotopy-Class Enumeration with Multi-Solution Jump Point Search",
+      "url": "https://arxiv.org/abs/2612.36028",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Skill2Env: Reinforcing Agents with Collective Skills",
-      "url": "https://arxiv.org/abs/2612.31936",
+      "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+      "url": "https://arxiv.org/abs/2612.36042",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Linguistic Cartography: Metric Spatial and Hierarchical Platial Representations in Language Models",
-      "url": "https://arxiv.org/abs/2612.31962",
+      "title": "Goal Recognition in Incomplete Domain Models: Rationality as Model Evidence",
+      "url": "https://arxiv.org/abs/2612.36082",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "url": "https://arxiv.org/abs/2612.31967",
+      "title": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
+      "url": "https://arxiv.org/abs/2612.36106",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
-      "url": "https://arxiv.org/abs/2612.31979",
+      "title": "Social Deduction Games for LLM Social Skills Improvement",
+      "url": "https://arxiv.org/abs/2612.36107",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
-      "url": "https://arxiv.org/abs/2612.31986",
+      "title": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
+      "url": "https://arxiv.org/abs/2612.36110",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography",
-      "url": "https://arxiv.org/abs/2612.32021",
+      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+      "url": "https://arxiv.org/abs/2612.36125",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-      "url": "https://arxiv.org/abs/2612.32044",
+      "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+      "url": "https://arxiv.org/abs/2612.36145",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "FoRSE: Foreground-Guided Residual Spatiotemporal Enhancement for Mitigating Temporal Hallucinations in Video-LLMs",
-      "url": "https://arxiv.org/abs/2612.32055",
+      "title": "CFR-bench: A benchmark for evaluating large language models on complex code reasoning",
+      "url": "https://arxiv.org/abs/2612.36165",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
-      "url": "https://arxiv.org/abs/2612.32088",
+      "title": "Inductive Biases in Natural Systems",
+      "url": "https://arxiv.org/abs/2612.36167",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "ChipSeer: Bringing Visual Intelligence to Chip Physical Design",
-      "url": "https://arxiv.org/abs/2612.32115",
+      "title": "EmoLongBench: Evaluating Emotional Support Across Long Conversations",
+      "url": "https://arxiv.org/abs/2612.36213",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "DISA: A Depth-Indexed Safety Audit for Looped Language Models",
-      "url": "https://arxiv.org/abs/2612.32176",
+      "title": "Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval",
+      "url": "https://arxiv.org/abs/2612.36222",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Extract Broadly, Calibrate Locally: Formulation-aware Multi-Fidelity Learning for Flame-Retardant Polymers",
-      "url": "https://arxiv.org/abs/2612.32185",
+      "title": "STA: Stage-Turn-Anchor Scheduling for Knowledge Distillation in Multi-Turn Domain-Specific Dialogue",
+      "url": "https://arxiv.org/abs/2612.36228",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "AMHSTrafficLab: An Industrial Benchmark for Routing and Regional Traffic Control in Large-Scale Resource-Competitive Transport Networks",
-      "url": "https://arxiv.org/abs/2612.32236",
+      "title": "Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support",
+      "url": "https://arxiv.org/abs/2612.36246",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Skill-$\\pi$: Skill-Policy Co-Evolution for Self-Improving Multimodal Reasoning",
-      "url": "https://arxiv.org/abs/2612.32245",
+      "title": "OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design",
+      "url": "https://arxiv.org/abs/2612.36282",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "Runtime Intervention for Reliable Coding Agents",
-      "url": "https://arxiv.org/abs/2612.32257",
+      "title": "Aligning Rule-Governed Agents and Their Evaluation",
+      "url": "https://arxiv.org/abs/2612.36294",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics",
-      "url": "https://arxiv.org/abs/2612.32310",
+      "title": "When Does the Harness Matter for LLM-Driven Discovery?",
+      "url": "https://arxiv.org/abs/2612.36303",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
-      "url": "https://arxiv.org/abs/2612.32326",
+      "title": "Feedback Is Not a Free Lunch: The Exploration Cost of Auxiliary Information in Agentic Algorithm Discovery",
+      "url": "https://arxiv.org/abs/2612.36306",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
-      "url": "https://arxiv.org/abs/2612.32345",
+      "title": "Use, but Verify: The Promise and Limits of AI in Psychological Research",
+      "url": "https://arxiv.org/abs/2612.36309",
       "source": "arXiv cs.AI",
       "category": "Research & Evaluation"
     },
     {
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "title": "RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.36331",
+      "source": "arXiv cs.AI",
+      "category": "Research & Evaluation"
+    },
+    {
+      "title": "One Score for All: Robust OOD Detection across Pretrained Classifiers",
+      "url": "https://arxiv.org/abs/2612.36340",
+      "source": "arXiv cs.AI",
+      "category": "Research & Evaluation"
+    },
+    {
+      "title": "How Much of Agent-Benchmark Progress Is Certifiable?",
+      "url": "https://arxiv.org/abs/2612.36344",
+      "source": "arXiv cs.AI",
+      "category": "Research & Evaluation"
+    },
+    {
+      "title": "Sound Follows Contact: Streaming Audio-Visual Generation with Contact-Aware State Grounding",
+      "url": "https://arxiv.org/abs/2612.36346",
+      "source": "arXiv cs.AI",
+      "category": "Research & Evaluation"
+    },
+    {
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "source": "MIT Technology Review",
       "category": "Industry & Labs"
     },
     {
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "MIT Technology Review",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
       "category": "Industry & Labs"
     },
     {
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "source": "MIT Technology Review",
-      "category": "Industry & Labs"
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review",
-      "category": "Industry & Labs"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind Blog",
-      "category": "Industry & Labs"
-    },
-    {
-      "title": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "source": "Anthropic News",
-      "category": "Industry & Labs"
+      "title": "AI Office presents expert findings on Frontier Robotics",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics",
+      "source": "EU Digital Strategy — AI",
+      "category": "Official & Regulatory"
     }
   ]
 }

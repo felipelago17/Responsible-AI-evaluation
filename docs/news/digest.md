@@ -9,6 +9,34 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-23
+
+### Official & Regulatory
+
+- **[EU Digital Strategy — AI]** [AI Office presents expert findings on Frontier Robotics](https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics)
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [AIrtist: Agentic Concept Development for Contemporary-Art Installations](https://arxiv.org/abs/2612.35548)
+- **[arXiv cs.CY]** [A Confucian Relational Responsibility Framework for AI Governance](https://arxiv.org/abs/2612.35580)
+- **[arXiv cs.CY]** [Assessing School Vulnerability to Climate Extremes and Atmospheric Pollution: A Multi-hazard Geospatial Framework](https://arxiv.org/abs/2612.35588)
+- **[arXiv cs.CY]** [HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation](https://arxiv.org/abs/2612.36904)
+- **[arXiv cs.CY]** [Strategic opacity as a safeguard against gaming in AI-assisted peer review](https://arxiv.org/abs/2612.37574)
+- **[arXiv cs.CY]** [Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors](https://arxiv.org/abs/2612.35764)
+- **[arXiv cs.CY]** [Where AI Assurance Ends: Designing Forensic Readiness into AI Systems](https://arxiv.org/abs/2612.35813)
+- **[arXiv cs.CY]** [Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children](https://arxiv.org/abs/2612.36039)
+- **[arXiv cs.CY]** [Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map](https://arxiv.org/abs/2612.36061)
+- **[arXiv cs.CY]** [Decision Model for Automatic Short Answer Grading](https://arxiv.org/abs/2612.36396)
+- **[arXiv cs.CY]** [Weighing the scales: Language models as judges of regulatory impact assessments](https://arxiv.org/abs/2612.37043)
+- **[arXiv cs.CY]** [More Than Meets the Label: An Outlet-Level Framework for Estimands, Inference and Evaluation in Source-Labeled News](https://arxiv.org/abs/2612.37174)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [The Download: Science’s existential AI crisis and the right to know](https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/)
+- **[OpenAI News]** [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)
+
+---
+
 ## 2026-12-22
 
 ### Research & Evaluation
