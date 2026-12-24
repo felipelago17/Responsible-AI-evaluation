@@ -9,6 +9,29 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-24
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Correct Numbers, Wrong Records: Record-Level Evaluation of LLM Quantity Extraction](https://arxiv.org/abs/2612.37887)
+- **[arXiv cs.CY]** [Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner](https://arxiv.org/abs/2612.37917)
+- **[arXiv cs.CY]** [For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done](https://arxiv.org/abs/2612.38765)
+- **[arXiv cs.CY]** [Evaluating the models of communication: a study of collaborative design in virtual environments](https://arxiv.org/abs/2612.39363)
+- **[arXiv cs.CY]** [Physics-hybrid emulation preserves street-scale thermal responses to urban design interventions](https://arxiv.org/abs/2612.39414)
+- **[arXiv cs.CY]** [RayMRT: A GPU-accelerated model for city-scale pedestrian mean radiant temperature mapping](https://arxiv.org/abs/2612.39453)
+- **[arXiv cs.CY]** [Defending Digital Democracy: Mitigating Redundancy Attacks in Voting Advice Applications](https://arxiv.org/abs/2612.39555)
+- **[arXiv cs.CY]** [LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk](https://arxiv.org/abs/2612.38683)
+- **[arXiv cs.CY]** [How Many Speak for the Tool? Community Evaluations of AI Coding Tools on r/vibecoding](https://arxiv.org/abs/2612.38758)
+- **[arXiv cs.CY]** [Using Epistemic Observability in Agentic Systems for Combating Hallucinations](https://arxiv.org/abs/2612.39299)
+- **[arXiv cs.CY]** [Towards Reliable Verification of Unauthorized Data Usage in Personalized Text-to-Image Diffusion Models](https://arxiv.org/abs/2410.10437)
+- **[arXiv cs.CY]** [Mitigating Societal Cognitive Overload in the Age of AI: Challenges and Directions](https://arxiv.org/abs/2504.19990)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/)
+
+---
+
 ## 2026-12-23
 
 ### Official & Regulatory
