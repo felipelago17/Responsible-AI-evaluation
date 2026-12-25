@@ -9,6 +9,25 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-25
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [HikmaTech: AI-Driven University of the Future Model for Autonomous Knowledge Institutions](https://arxiv.org/abs/2612.39777)
+- **[arXiv cs.CY]** [AI Alignment and Governance as Normative Institutional Design](https://arxiv.org/abs/2612.39861)
+- **[arXiv cs.CY]** [The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI](https://arxiv.org/abs/2612.40457)
+- **[arXiv cs.CY]** [Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents](https://arxiv.org/abs/2612.40764)
+- **[arXiv cs.CY]** [You Can't Be "Unbiased" on a Moving Train: The Framing of Consensus in Truth Validation Frameworks on Online Platforms](https://arxiv.org/abs/2612.40940)
+- **[arXiv cs.CY]** [Agentic AI in Project Management](https://arxiv.org/abs/2612.40131)
+- **[arXiv cs.CY]** [The additive illusion of artificial intelligence in scientific discovery](https://arxiv.org/abs/2612.40334)
+- **[arXiv cs.CY]** [How Much of the Satellite-Poverty Temporal Gap Is Survey Noise? Measuring and Respecting the Label-Noise Ceiling](https://arxiv.org/abs/2612.40961)
+- **[arXiv cs.CY]** [BenBiasEval: A Multi-Task Benchmark for Evaluating Social Bias in Language Models in Bengali](https://arxiv.org/abs/2612.40974)
+- **[arXiv cs.CY]** [Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts](https://arxiv.org/abs/2612.41197)
+- **[arXiv cs.CY]** [The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems](https://arxiv.org/abs/2503.03750)
+- **[arXiv cs.CY]** [AgentSUMO: An Agentic Framework for Interactive Simulation Scenario Generation in SUMO via Large Language Models](https://arxiv.org/abs/2511.06804)
+
+---
+
 ## 2026-12-24
 
 ### Research & Evaluation
