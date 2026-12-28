@@ -9,6 +9,14 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-28
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [This invisible light could make indoor air safer](https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/)
+
+---
+
 ## 2026-12-27
 
 *No new relevant items retrieved today.*
