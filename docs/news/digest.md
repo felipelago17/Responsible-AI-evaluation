@@ -9,6 +9,29 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-29
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Student Performance Improvement in the Single-Variable Calculus Track with Course-Bound AI Agents: An Analysis of the First Pilot of AID-CIF](https://arxiv.org/abs/2612.41723)
+- **[arXiv cs.CY]** [Beyond Isolated Cultures: Cultural-Sphere Priors Improve Cultural Characterization and Narrow Low-Resource Alignment Gaps](https://arxiv.org/abs/2612.41749)
+- **[arXiv cs.CY]** [Automating AI Incident Management: The ASPIRE Framework for Standardized Response in Critical Infrastructure](https://arxiv.org/abs/2612.41834)
+- **[arXiv cs.CY]** [Beyond Deepfakes: Mechanisms, Harms and Controls in Documented Generative-AI Misinformation](https://arxiv.org/abs/2612.42958)
+- **[arXiv cs.CY]** [Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making](https://arxiv.org/abs/2612.43316)
+- **[arXiv cs.CY]** [Sci-Universe: Scaling Verifiable Scientific Environments via Trajectory Rewinding](https://arxiv.org/abs/2612.43389)
+- **[arXiv cs.CY]** [Is AI the new calculator? Gains with the tool and learning without it](https://arxiv.org/abs/2612.45142)
+- **[arXiv cs.CY]** [AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs](https://arxiv.org/abs/2612.42560)
+- **[arXiv cs.CY]** [Records Disposition in Japan's Central Government: Norm, Practice, and the Applicability of AI](https://arxiv.org/abs/2612.42622)
+- **[arXiv cs.CY]** [Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection](https://arxiv.org/abs/2612.43005)
+- **[arXiv cs.CY]** [Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia](https://arxiv.org/abs/2612.43206)
+- **[arXiv cs.CY]** [The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots](https://arxiv.org/abs/2612.43528)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [Four predictions for cybersecurity in 2027](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/)
+
+---
+
 ## 2026-12-28
 
 ### Industry & Labs
