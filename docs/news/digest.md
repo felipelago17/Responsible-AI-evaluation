@@ -9,6 +9,29 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-30
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Pathways to Harm from AI in Satellite Systems: An Interdisciplinary Analysis for AI Safety and Space Governance](https://arxiv.org/abs/2612.45622)
+- **[arXiv cs.CY]** [Who Checks the Trader? Intent, Mandate and Review for Personal AI Trading Agents](https://arxiv.org/abs/2612.45701)
+- **[arXiv cs.CY]** [Circumstance or Effort? Fairness Auditing Under Declared Worldviews](https://arxiv.org/abs/2612.46656)
+- **[arXiv cs.CY]** [Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks](https://arxiv.org/abs/2612.45710)
+- **[arXiv cs.CY]** [Political Cycles in AI Safety Research](https://arxiv.org/abs/2612.46833)
+- **[arXiv cs.CY]** [Fairness Score and Process Standardization: Framework for Fairness Certification in Artificial Intelligence Systems](https://arxiv.org/abs/2201.06952)
+- **[arXiv cs.CY]** [Conversational DNA: A Visual Language and Interactive Atlas of Human and AI Dialogue](https://arxiv.org/abs/2508.07520)
+- **[arXiv cs.CY]** [One Capability or Many? How the Scale of Benchmark Scores Shapes What AI Leaderboards Appear to Measure](https://arxiv.org/abs/2608.29420)
+- **[arXiv cs.CR]** [Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity](https://arxiv.org/abs/2612.45480)
+- **[arXiv cs.CR]** [Dynamic Identifier Reconfiguration for Automotive CAN Cybersecurity: A Reproducible Evaluation of Synchronization Reliability](https://arxiv.org/abs/2612.45559)
+- **[arXiv cs.CR]** [ciDoS: Denial of Continuous Integration Service](https://arxiv.org/abs/2612.45629)
+- **[arXiv cs.CR]** [GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions](https://arxiv.org/abs/2612.45632)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [Here are the climate highs and lows of 2026](https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/)
+
+---
+
 ## 2026-12-29
 
 ### Research & Evaluation
