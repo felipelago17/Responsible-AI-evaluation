@@ -9,6 +9,25 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-31
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Regulating Privacy-Enhancing Crypto-Assets: A Selective Transparency Model](https://arxiv.org/abs/2612.47487)
+- **[arXiv cs.CY]** [Urban Heat, Urban Sales: Understanding Neighborhood Retail Sensitivity to Extreme Heat in Seoul, South Korea](https://arxiv.org/abs/2612.47595)
+- **[arXiv cs.CY]** [Catalog of Field-specific Ethical Requirements for AI Certification](https://arxiv.org/abs/2612.48153)
+- **[arXiv cs.CY]** [The Weather Alibi: Cross-Carrier Causal Auditing of Airline "Weather" and Unmatched "ATC/NAS" Attribution in U.S. Federal Aviation Filings](https://arxiv.org/abs/2612.48713)
+- **[arXiv cs.CY]** [Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA](https://arxiv.org/abs/2612.48993)
+- **[arXiv cs.CY]** [Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167)
+- **[arXiv cs.CY]** [When cooperative LLM agents self-organize into inefficient societies](https://arxiv.org/abs/2612.47199)
+- **[arXiv cs.CY]** [Debiasing Text Representations with Modular Latent-Space Operations](https://arxiv.org/abs/2612.48342)
+- **[arXiv cs.CY]** [AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads](https://arxiv.org/abs/2612.48724)
+- **[arXiv cs.CY]** [Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks](https://arxiv.org/abs/2612.48971)
+- **[arXiv cs.CY]** [Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions](https://arxiv.org/abs/2612.49032)
+- **[arXiv cs.CY]** [DeepTutor: Towards Agentic Personalized Tutoring](https://arxiv.org/abs/2604.26962)
+
+---
+
 ## 2026-12-30
 
 ### Research & Evaluation
