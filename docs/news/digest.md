@@ -9,6 +9,29 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2027-01-01
+
+### Research & Evaluation
+
+- **[arXiv cs.CY]** [Towards Intervention Policies on Social Media for a Better Society: Understanding Users' Behavior and Validating Generative Simulations](https://arxiv.org/abs/2612.49171)
+- **[arXiv cs.CY]** [Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity](https://arxiv.org/abs/2612.49387)
+- **[arXiv cs.CY]** [Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems](https://arxiv.org/abs/2612.49412)
+- **[arXiv cs.CY]** [The Inspection Test: Can a Hidden Breach of an AI Training Limit Be Caught? A Pre-registered Pilot](https://arxiv.org/abs/2612.49418)
+- **[arXiv cs.CY]** [Executable Payroll Rules: Empirical Evaluation of a Multi-Layer Verification Pipeline for Canadian Statutory Updates](https://arxiv.org/abs/2612.49502)
+- **[arXiv cs.CY]** [Competitive Agentic Shopping May Hurt Consumers](https://arxiv.org/abs/2612.49572)
+- **[arXiv cs.CY]** [Measuring Stochastic Events in a Press Archive with Local Open-Weight Models: Validation without Human Labels](https://arxiv.org/abs/2612.50527)
+- **[arXiv cs.CY]** [What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure](https://arxiv.org/abs/2612.50644)
+- **[arXiv cs.CY]** [Finite Life as the Ground of AI Ethics: Technical Success and the Evacuation of Human Agency](https://arxiv.org/abs/2612.27270)
+- **[arXiv cs.CR]** [Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty](https://arxiv.org/abs/2612.49213)
+- **[arXiv cs.CR]** [Chance or Volume: What Redrawing a Random Committee Buys in Intrusion Detection](https://arxiv.org/abs/2612.49534)
+- **[arXiv cs.CR]** [The Delegation Dilemma: AI Control Across Intelligence Gaps](https://arxiv.org/abs/2612.49595)
+
+### Industry & Labs
+
+- **[MIT Technology Review]** [Until breathing feels good](https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/)
+
+---
+
 ## 2026-12-31
 
 ### Research & Evaluation
