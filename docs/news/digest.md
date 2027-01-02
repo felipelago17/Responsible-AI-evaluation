@@ -9,6 +9,12 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2027-01-02
+
+*No new relevant items retrieved today.*
+
+---
+
 ## 2027-01-01
 
 ### Research & Evaluation
